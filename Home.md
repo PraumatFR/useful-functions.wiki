@@ -10,10 +10,10 @@ From there you go to your application then in bot and activate this : "SERVER ME
 
 Now you need to put this code : 
 ```js 
-const bot = new Discord.Client()
+const bot = new Discord.Client();
 bot.on('ready', () => {
-bot.guilds.cache.get(YourGuildID).members.fetch({force:true})
-})
+bot.guilds.cache.get(YourGuildID).members.fetch({force:true});
+});
 ```
 
 
