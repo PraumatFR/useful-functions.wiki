@@ -13,4 +13,3 @@ bot.guilds.cache.get('834757598355390484').members.fetch({force:true})```
 
 
 _(I was quite lost the first time I saw that programme couldn't recognize any event from some user)_
-``
