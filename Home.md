@@ -9,7 +9,7 @@ From there you go to your application then in bot and activate this : "SERVER ME
 
 Now you need to put this code : 
 ```js 
-bot.guilds.cache.get('834757598355390484').members.fetch({force:true})
+bot.guilds.cache.get(YourGuildID).members.fetch({force:true})
 ```
 
 
