@@ -1,1 +1,1 @@
-You can find the function here : [test](https://github.com/PraumatFR/useful-functions/blob/main/functions/identifyUser())
+The code of this function is [here.]([test](https://github.com/PraumatFR/useful-functions/blob/main/functions/identifyUser()))
