@@ -13,4 +13,4 @@ bot.guilds.cache.get(YourGuildID).members.fetch({force:true})
 ```
 
 
-_(I was quite lost the first time I saw that programme couldn't recognize any event from some user)_
+_(I was quite lost the first time I saw that my programme couldn't recognize any event from some user)_
