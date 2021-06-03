@@ -1,6 +1,6 @@
 # function identifyUser() 
 
-This function will find the user you want by multiple way depending how you type your command. 
+[This function]([test](https://github.com/PraumatFR/useful-functions/blob/main/functions/identifyUser())) will find the user you want by multiple way depending how you type your command. 
 
 ⚠️ With this function your programme need to have the target user in cache ⚠️ 
 
